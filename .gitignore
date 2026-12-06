@@ -1,0 +1,25 @@
+# ---- 生成物 / 缓存 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+
+# ---- 运行时数据：绝对不能进仓库 ----
+assets/
+cache/
+downloads/
+
+# ---- 本地配置：含 AppID/AppSecret/Cookie ----
+qqbot/config.json
+config.json
+cookie*.txt
+.env
+*.secret
+
+# ---- 编辑器 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

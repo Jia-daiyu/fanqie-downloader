@@ -1,0 +1,32 @@
+{
+  "onebot_api": "http://127.0.0.1:3000",
+  "token": "",
+  "listen_host": "0.0.0.0",
+  "listen_port": 8099,
+  "listen_path": "/onebot",
+
+  "prefix": "/番茄",
+  "allowed_groups": [],
+  "admin_users": [123456789],
+  "cooldown": 60,
+  "max_chapters": 300,
+  "daily_downloads": 20,
+  "daily_chapters": 0,
+  "per_user_daily": 5,
+  "upload": true,
+  "max_file_mb": 60,
+  "progress_step": 10,
+  "progress_min_interval": 20,
+
+  "output_dir": "",
+  "jobs": 6,
+  "format": "txt,epub",
+  "cookie": "",
+  "backend": "direct",
+  "nodes": [],
+  "node_timeout": 8,
+  "unidbg_api": "http://127.0.0.1:8099",
+  "unidbg_batch": 30,
+  "request_delay": 0.15,
+  "retries": 3
+}

@@ -1,0 +1,16 @@
+server:
+  address: 127.0.0.1        # 只监听回环，公网访问不到
+  port: 8099
+
+fq:
+  api:
+    device-pool:
+      enabled: true
+      size: 5
+
+spring:
+  redis:
+    host: 127.0.0.1         # 本机 Redis（apt 装的）
+    port: 6379
+    password:
+    database: 0

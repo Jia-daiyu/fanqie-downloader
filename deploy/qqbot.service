@@ -1,0 +1,16 @@
+[Unit]
+Description=Fanqie novel QQ bot (OneBot v11)
+After=network-online.target fqnovel-unidbg.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/fanqie-bot
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/fanqie-bot/venv/bin/python /opt/fanqie-bot/qqbot/run.py --config /opt/fanqie-bot/qqbot/config.json
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

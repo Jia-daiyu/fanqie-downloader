@@ -1,0 +1,17 @@
+[Unit]
+Description=Fanqie novel downloader web console
+After=network-online.target fqnovel-unidbg.service
+Wants=network-online.target fqnovel-unidbg.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/fanqie-bot
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONUNBUFFERED=1
+Environment=FQ_WEB_PASSWORD=CHANGE_ME
+ExecStart=/opt/fanqie-bot/venv/bin/python /opt/fanqie-bot/webui/server.py --config /opt/fanqie-bot/qqbot/config.json --host 0.0.0.0 --port 8080
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

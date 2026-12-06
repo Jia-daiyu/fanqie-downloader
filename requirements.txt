@@ -1,0 +1,5 @@
+fonttools>=4.50
+brotli>=1.1
+pillow>=10.0
+numpy>=1.24
+websocket-client>=1.6   # 仅官方机器人模式需要

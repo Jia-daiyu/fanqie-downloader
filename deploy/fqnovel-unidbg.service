@@ -1,0 +1,15 @@
+[Unit]
+Description=FQNovel unidbg signature service (no-cookie full text)
+After=network-online.target redis-server.service
+Wants=network-online.target redis-server.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/fqnovel-unidbg
+ExecStart=/usr/bin/java -Xmx3g -jar /opt/fqnovel-unidbg/target/unidbg-boot-server-0.0.1-SNAPSHOT.jar
+Restart=always
+RestartSec=5
+SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target

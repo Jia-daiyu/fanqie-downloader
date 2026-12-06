@@ -1,0 +1,33 @@
+{
+  "onebot_api": "http://127.0.0.1:3000",
+  "token": "",
+  "listen_host": "127.0.0.1",
+  "listen_port": 8098,
+  "listen_path": "/onebot",
+
+  "prefix": "/番茄",
+  "allowed_groups": [],
+  "admin_users": [],
+  "cooldown": 60,
+  "max_chapters": 300,
+  "daily_downloads": 20,
+  "daily_chapters": 3000,
+  "per_user_daily": 5,
+  "upload": true,
+  "max_file_mb": 60,
+  "progress_step": 10,
+  "progress_min_interval": 20,
+
+  "output_dir": "/opt/fanqie-bot/downloads",
+  "jobs": 6,
+  "format": "txt,epub",
+  "cookie": "",
+  "backend": "unidbg",
+  "nodes": [],
+  "node_timeout": 8,
+  "unidbg_api": "http://127.0.0.1:8099",
+  "unidbg_batch": 30,
+  "unidbg_timeout": 60,
+  "request_delay": 0.15,
+  "retries": 3
+}
